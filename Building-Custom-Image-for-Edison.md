@@ -78,8 +78,8 @@ Tell the build system to install SmartHome OCF servers along with the dependenci
         smarthome-ocf-servers \
         "
 
-####4.4 Enable mraa nodejs bindings only:
-Demo needs only the Node.js mraa and upm bindings, so add the following lines at the end of conf/local.conf to built/package only Node.js bindings.
+####4.4 Enable mraa nodejs bindings:
+SmartHome OCF servers needs only the Node.JS mraa and upm bindings, so add the following lines at the end of conf/local.conf to built/package only Node.JS bindings.
 
     BINDINGS_pn-mraa = "nodejs"
     BINDINGS_pn-upm = "nodejs"
