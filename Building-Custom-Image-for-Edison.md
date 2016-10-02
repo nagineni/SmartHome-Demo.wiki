@@ -25,16 +25,16 @@ The requirement you need to meet before using the Yocto Project is getting a Yoc
     $ git checkout -b krogoth origin/krogoth
 
 #####3.1 Fetch the required layers:
-    - IoTivity layer: 
+    IoTivity layer: 
     $ git clone https://git.yoctoproject.org/git/meta-oic
     
-    - IoTivity Node.JS bindings and SmartHome layers:
+    SmartHome and iotivity-node layers:
     $ git clone https://github.com/ostroproject/meta-iot-web.git
     
-    - BSP layers for your Edsion:
+    BSP layers for Edsion:
     $ git clone https://github.com/ostroproject/meta-ostro-bsp.git
     
-    - Middleware layer for the IoT:
+    Middleware layer for the IoT:
     $ git clone https://github.com/ostroproject/meta-intel-iot-middleware.git
 
 ###4. Configure the build 
@@ -46,11 +46,11 @@ Use the setup.sh script to initialize the build environment for Edison.
 Add required layers by opening conf/bblayers.conf which is found on the build directory.
 
     BBLAYERS += " \
-      <your-path-to>/poky/meta-ostro-bsp \
-      <your-path-to>/poky/meta-ostro-bsp/meta-edison-bsp \
-      <your-path-to>/poky/meta-iot-web \
-      <your-path-to>/poky/meta-oic \
-      <your-path-to>/poky/meta-intel-iot-middleware \
+      <path-to>/poky/meta-ostro-bsp \
+      <path-to>/poky/meta-ostro-bsp/meta-edison-bsp \
+      <path-to>/poky/meta-iot-web \
+      <path-to>/poky/meta-oic \
+      <path-to>/poky/meta-intel-iot-middleware \
       "
 
 ####4.2 Set up the machine architecture:
