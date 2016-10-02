@@ -39,6 +39,7 @@ The requirement you need to meet before using the Yocto Project is getting a Yoc
 
 ### Configure the build 
 Use the setup.sh script to initialize the build environment for Edison. 
+
     $ source oe-init-build-env
 
 #### Set up layer configuration:
