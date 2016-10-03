@@ -1,6 +1,6 @@
 ## Building Custom Image for Edison
 
-This documentation goes though the process of manually building a Yocto image for the Intel Edison hardware that we can use for running the SmartHome Demo.
+This documentation goes through the process of manually building a Yocto image for the Intel Edison hardware that we can use for running the SmartHome Demo.
 
 Instructions in this document are valid for a recent Ubuntu Linux distribution and should be valid for other distributions with minor changes.
 
@@ -58,7 +58,7 @@ Specify the machine architecture as Edison.
 
     $ echo "MACHINE = \"edison\"" >> conf/local.conf
 
-####4.3 Install SmartHome OCF servers and dependencies in the image
+####4.3 Install packages
 Tell the build system to install SmartHome OCF servers along with the dependencies in the image by adding the following lines in 'conf/local.conf':
 
     IMAGE_INSTALL_append = " \
