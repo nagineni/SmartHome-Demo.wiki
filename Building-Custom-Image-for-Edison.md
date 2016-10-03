@@ -58,7 +58,7 @@ Specify the machine architecture as Edison.
 
     $ echo "MACHINE = \"edison\"" >> conf/local.conf
 
-####4.3 SmartHome OCF servers and dependencies in the image
+####4.3 Install SmartHome OCF servers and dependencies in the image
 Tell the build system to install SmartHome OCF servers along with the dependencies in the image by adding the following lines in 'conf/local.conf':
 
     IMAGE_INSTALL_append = " \
